@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SENAI Araras • 25 Anos</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <nav aria-label="Links principais">
+      <a href="#">Gmail</a>
+      <a href="#">Imagens</a>
+    </nav>
+    <button class="login">Fazer login</button>
+  </header>
+
+    <main>
+      
+        <article aria-labelledby="logo">
+          <img src="./img/Logo google.png" 
+          alt="SENAI Araras 25 Anos + Google" 
+          class="logo-central"
+          onmouseover="this.src='./img/Logo google com confete.png'" 
+          onmouseout="this.src='./img/Logo google.png'"> <!-- "onmouseover": quando o mouse estiver em cima. "onmouseout": quando o mouse estiver fora.-->
+        </article>
+   
+         <article>
+           <form role="search" aria-label="Pesquisa comemorativa" onsubmit="return false;"> <!-- Pesquisei na intenet o "form" -->                <section class="search-box">
+                     <input type="search" placeholder="Pesquisar no Google" aria-label="Digite sua pesquisa">
+                </section>
+
+                <section class="actions">
+                     <button type="submit">Pesquisa Google</button>
+                     <button type="submit">Estou com sorte</button>
+                 </section>
+           </form>
+         </article>
+    </main>
+
+     <section class="region">
+         Brasil
+     </section>
+  
+    <footer>
+         <nav aria-label="Rodapé">
+             <article>
+                 <a href="#">Sobre</a>
+                 <a href="#">Publicidade</a>
+                 <a href="#">Negócios</a>
+                 <a href="#">Como funciona a pesquisa</a>
+             </article>
+         
+            <article>
+                 <a href="#">Privacidade</a>
+                 <a href="#">Termos</a>
+                 <a href="#">Configurações</a>
+            </article>     
+       </nav>
+    </footer>
+
+</body>
+</html>
